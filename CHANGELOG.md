@@ -4,6 +4,18 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/en/1.0.0/) and this project adheres to [Semantic Versioning](http://semver.org).
 
+## [v2.0.1](https://github.com/ghacts/manual-deploy-to-netlify/compare/v2.0.0...v2.0.1) (2026-12-25)
+
+### Bug Fixes
+
+- update GitHub actions versions
+
+- deploy without building
+
+- add step to install Netlify CLI
+
+Full Changelog: [v2.0.0...v2.0.1](https://github.com/ghacts/manual-deploy-to-netlify/compare/v2.0.0...v2.0.1)
+
 ## [v2.0.0](https://github.com/ghacts/manual-deploy-to-netlify/compare/v1.0.1...v2.0.0) (2024-04-30)
 
 ### Bug Fixes
